@@ -1,5 +1,3 @@
-# Benchmarks of conversions
-
 See docs for `VerifiedObject` trait for more information about safe conversions.
 
 ## Safe vs unsafe conversions for built-in Ruby types
