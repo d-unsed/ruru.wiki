@@ -30,7 +30,7 @@
     For example if your method signature looks like
 
     ```rust
-    fn some_method(array: ruru::Result<Array>) -> NilClass {}
+    fn some_method(array: Array) -> NilClass {}
     ```
 
     `array` variable will have type `array: Result<Array, Error>`
